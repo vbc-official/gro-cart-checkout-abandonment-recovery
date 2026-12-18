@@ -1,0 +1,17 @@
+{
+  "name": "gro-cart-checkout-abandonment-recovery",
+  "displayName": "Multi-Channel Cart and Checkout Abandonment Recovery Flows (Luồng khôi phục giỏ hàng và thanh toán bị bỏ dở đa kênh)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-cart-checkout-abandonment-recovery",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Multi-Channel Cart and Checkout Abandonment Recovery Flows | Luồng khôi phục giỏ hàng và thanh toán bị bỏ dở đa kênh - Xây dựng chuỗi nhắc nhở giỏ hàng bị bỏ quên phân khúc theo hành",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-cart-checkout-abandonment-recovery (Luồng khôi phục giỏ hàng và thanh toán bị bỏ dở đa kênh) to my current task",
+    "Validate inputs and checklist for gro-cart-checkout-abandonment-recovery"
+  ]
+}
